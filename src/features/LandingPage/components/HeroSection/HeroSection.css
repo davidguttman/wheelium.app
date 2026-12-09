@@ -170,3 +170,21 @@
     width: 100%;
   }
 }
+
+.waitlist-helper {
+  margin-top: 10px;
+  text-align: center;
+}
+
+.waitlist-error {
+  font-size: 0.875rem;
+  color: var(--color-text-primary);
+  margin: 0 0 6px;
+}
+
+.waitlist-consent {
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+  opacity: 0.7;
+  margin: 0;
+}
